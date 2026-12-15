@@ -31,7 +31,7 @@ npm run dev
 ## Limits
 
 - Single player, local only: the best score is kept in this browser, and there is no leaderboard or account.
-- One undo step, not a full history.
+- Undo keeps the last 20 moves, not the whole game.
 - No back end, so nothing syncs between devices.
 
 ## Tests
