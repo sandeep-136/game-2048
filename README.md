@@ -4,6 +4,10 @@
 
 A polished version of the classic 2048 sliding-tile game, built with React. Merge matching tiles, chase the 2048 tile, and try to beat your best score - it is saved between sessions along with the full game state.
 
+## What it is
+
+2048 in React: arrow keys or swipe to move tiles, with undo, best-score saving and smooth animations.
+
 ## Features
 
 - **Smooth tile animations** - every tile is a persistent element with its own identity, so slides, spawns and merges animate properly instead of snapping
@@ -17,12 +21,18 @@ A polished version of the classic 2048 sliding-tile game, built with React. Merg
 
 React + Vite. The entire game engine (`src/lib/game.js`) is a pure, framework-free state-transition module - board state in, new board state out - which keeps the React layer thin and the rules fully testable.
 
-## Run locally
+## How to run it
 
 ```bash
 npm install
 npm run dev
 ```
+
+## Limits
+
+- Single player, local only: the best score is kept in this browser, and there is no leaderboard or account.
+- One undo step, not a full history.
+- No back end, so nothing syncs between devices.
 
 ## Tests
 
